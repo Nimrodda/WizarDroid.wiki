@@ -1,5 +1,3 @@
-# WizarDroid
-
 WizarDroid is an Android library for creating Wizard like Activities such as Windows Setup Wizard, Step by Step installation processes, etc. It is built on top of Android's Fragments which act as the Wizard's steps. WizarDroid is completely configurable and support dynamic flow. Whenever you feel like you want to add an additional step, all you have to do is add it to the flow and that's it!
 
 ## Why do we need WizarDroid?
