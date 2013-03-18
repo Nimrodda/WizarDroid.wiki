@@ -2,7 +2,7 @@ WizarDroid is an Android library for creating Wizard like Activities such as Win
 
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#how-does-it-work)
-3.    [Basic usage](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#basic-usage)
+3.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
 4.    [Documentation]
 
 ## Why do I need it?
@@ -21,7 +21,7 @@ You start by inheriting from WizardActivity and create steps by inheriting from 
 
 By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the WizardActivity layout which upon click will mark the current step "DONE" and proceed to the next one until the wizard reached the last step.
 
-## Basic usage
+## Getting started
 
 The basic Wizard scenario:
 
