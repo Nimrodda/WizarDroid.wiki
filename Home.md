@@ -8,6 +8,8 @@ WizarDroid is an Android library for creating Wizard like Activities such as Win
 
 2. Easy to maintain - the wizard's flow is configured only in one place! You don't need to go to each and every single step to hard code which step it will call next, etc.
 
+3. Simplicity - use one activity to do more stuff! It looks good, it works faster and it's clean.
+
 ## How does it work?
 
 WizarDroid is built using Android's Fragments and uses the Support Library to ensure compatibility with devices that use Android API 9 and above. In the core of WizarDroid, it uses FragmentManager to dynamically replace the Fragments (The "Steps") displayed in the Activity.
