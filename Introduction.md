@@ -1,4 +1,6 @@
-WizarDroid is an Android library for creating Wizard like Activities such as Windows Setup Wizard, Step by Step installation processes, etc. It is built on top of Android's Fragments which act as the Wizard's steps. WizarDroid is completely configurable and support dynamic flow. Whenever you feel like you want to add an additional step, all you have to do is add it to the flow and that's it!
+WizarDroid is a lightweight Android library for creating Wizard like Activities such as Windows Setup Wizard, Step by Step processes, etc. It is built on top of Android's Fragments which act as the Wizard's steps. You don't need to care of the persistence since WizarDroid will take care of it for you.
+
+Let's say you have a step-by-step process in your app for filling up a form and the user moves from one screen to another. **If your flow is hardcoded, you are doing it WRONG!** [You want to know why?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#why-do-i-need-it)
 
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#how-does-it-work)
@@ -8,11 +10,9 @@ WizarDroid is an Android library for creating Wizard like Activities such as Win
 
 ## Why do I need it?
 
-1. Scalability - if you care about your application's scalability you should definitely use WizarDroid. Instead of hard coding your application flow, which is totally the wrong way to go in my opinion, you can use WizarDroid to dynamically control the flow of the application.
+*    Scalability - centralize your app's flow in one place and minimize the chances to create new bugs in your app!
+*    Simplicity - use one activity to do more stuff! It looks good, it works faster and it's clean.
 
-2. Easy to maintain - the wizard's flow is configured only in one place! You don't need to go to each and every single step to hard code which step it will call next, etc.
-
-3. Simplicity - use one activity to do more stuff! It looks good, it works faster and it's clean.
 
 ## How does it work?
 
