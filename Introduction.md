@@ -197,7 +197,7 @@ For more complex scenarios continue to the Advanced section.**
 Installation
 ------------
 
-1.    Maven
+*    Maven
 
 Put the following in your pom.xml file under the dependencies element:
 
@@ -207,8 +207,8 @@ Put the following in your pom.xml file under the dependencies element:
         <version>1.0.0-SNAPSHOT</version>
     </dependency>
 
-2.    Download the pre-compiled WizarDroid jar.
-3.    Clone this GIT repository and build by yourself.
+*    Download the pre-compiled WizarDroid jar.
+*    Clone this GIT repository and build by yourself.
 
 License
 -------
