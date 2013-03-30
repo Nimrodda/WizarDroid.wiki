@@ -3,7 +3,7 @@ WizarDroid is an Android library for creating Wizard like Activities such as Win
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#how-does-it-work)
 3.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
-4.    [Installation](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
+4.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
 5.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
 
 ## Why do I need it?
@@ -208,7 +208,7 @@ Put the following in your pom.xml file under the dependencies element:
         <version>1.0.0-SNAPSHOT</version>
     </dependency>
 
-*    Download the pre-compiled WizarDroid jar from [SourceForge](https://sourceforge.net/projects/cpwizardroid/)
+*    Download the pre-compiled WizarDroid jar from [SourceForge](https://sourceforge.net/projects/cpwizardroid/).
 *    Clone this GIT repository and build by yourself.
 
 License
