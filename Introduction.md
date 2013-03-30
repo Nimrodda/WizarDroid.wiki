@@ -17,7 +17,7 @@ Let's say you have a step-by-step process in your app for filling up a form and 
 
 *    **Persistence** - WizarDroid takes care of your steps' persistence so you don't need to worry about it.
 
-*    **Seamless** - depending on another activity in your wizard? For instance, taking a picture? No problems, WizarDroid will continue the wizard from where it stopped before launching another activity.
+*    **Seamless** - depending on another activity in your wizard? For instance, taking a picture? No problems, WizarDroid will continue the wizard from where it stopped once the supporting activity finished its job.
 
 ## How does it work?
 
