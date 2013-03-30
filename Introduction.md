@@ -208,7 +208,7 @@ Put the following in your pom.xml file under the dependencies element:
         <version>1.0.0-SNAPSHOT</version>
     </dependency>
 
-*    Download the pre-compiled WizarDroid jar.
+*    Download the pre-compiled WizarDroid jar from [SourceForge](https://sourceforge.net/projects/cpwizardroid/)
 *    Clone this GIT repository and build by yourself.
 
 License
