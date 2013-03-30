@@ -21,7 +21,7 @@ WizarDroid is built using Android's Fragments and uses the Support Library to en
 
 You start by inheriting from WizardActivity and create steps by inheriting from WizardStep. Once you have those done, you can create a WizardFlow and give it a go!
 
-By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the WizardActivity layout which upon click will mark the current step "DONE" and proceed to the next one until the wizard reached the last step.
+By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one.
 
 ## Getting started
 
