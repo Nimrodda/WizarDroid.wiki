@@ -10,8 +10,9 @@ Let's say you have a step-by-step process in your app for filling up a form and 
 
 ## Why do I need it?
 
-*    Scalability - centralize your app's flow in one place and minimize the chances to create new bugs in your app!
-*    Simplicity - use one activity to do more stuff! It looks good, it works faster and it's clean.
+*    **Scalability** - centralize your app's flow in one place and minimize the chances to create new bugs in your app!
+
+*    **Simplicity** - use one activity to do more stuff! It looks good, it works faster and it's clean.
 
 
 ## How does it work?
