@@ -15,12 +15,15 @@ Let's say you have a step-by-step process in your app for filling up a form and 
 
 *    **Simplicity** - use one activity to do more stuff! It looks good, it works faster and it's clean.
 
+*    **Persistence** - WizarDroid takes care of your steps' persistence so you don't need to worry about it.
+
+*    **Seamless** - depending on another activity in your wizard? For instance, taking a picture? No problems, WizarDroid will continue the wizard from where it stopped before launching another activity.
 
 ## How does it work?
 
 WizarDroid is built using Android's Fragments and uses the Support Library to ensure compatibility with devices that use Android API 9 and above. In the core of WizarDroid, it uses FragmentManager to dynamically replace the Fragments (The "Steps") displayed in the Activity.
 
-You start by inheriting from WizardActivity and create steps by inheriting from WizardStep. Once you have those done, you can create a WizardFlow and give it a go!
+You start by inheriting from WizardActivity and create steps by inheriting from WizardStep. Once you have those done, you can create a WizardFlow and give it a go! You don't need to worry about persisting your data from one step to another because WizarDroid **does that for you!**
 
 By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one.
 
