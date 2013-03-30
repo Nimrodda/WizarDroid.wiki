@@ -3,7 +3,7 @@ WizarDroid is an Android library for creating Wizard like Activities such as Win
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/_preview#how-does-it-work)
 3.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
-4.    [Installation]
+4.    [Installation](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
 
 ## Why do I need it?
 
