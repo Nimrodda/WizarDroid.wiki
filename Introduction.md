@@ -1,4 +1,4 @@
-WizarDroid is a lightweight Android library for creating Wizard like Activities such as Windows Setup Wizard, Step by Step processes, etc. It is built on top of Android's Fragments which act as the Wizard's steps. You don't need to care of the persistence since WizarDroid will take care of it for you.
+![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid is a lightweight Android library for creating Wizard like Activities such as Windows Setup Wizard, Step by Step processes, etc. It is built on top of Android's Fragments which act as the Wizard's steps. You don't need to care of the persistence since WizarDroid will take care of it for you.
 
 Let's say you have a step-by-step process in your app for filling up a form and the user moves from one screen to another. 
 **If your flow is hardcoded, you are doing it WRONG!** [Want to know why?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
