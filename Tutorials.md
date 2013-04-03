@@ -1,0 +1,1 @@
+This page will contain tutorials of how to make an advanced use of WizarDroid
