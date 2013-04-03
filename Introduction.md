@@ -7,7 +7,8 @@ Let's say you have a step-by-step process in your app for filling up a form and 
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
 3.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
 4.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
-5.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
+5.    [Advanced usage tutorials](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials)
+6.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
 
 ## Why do I need it?
 
@@ -198,7 +199,7 @@ The basic Wizard scenario:
 Press the next button to go to the next step and press your phone's back button to go back one step.
 
 **This is just a simple example of what you can do with WizarDroid.
-For more complex scenarios continue to the Advanced section.**
+For more complex scenarios continue to the [Advanced section](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials).**
 
 Installation
 ------------
