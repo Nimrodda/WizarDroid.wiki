@@ -13,9 +13,9 @@ To pass data among wizard steps, simply annotate the fields you wish to pass on 
         @ContextVariable
         private String lastname;
 
-WizarDroid will then automatically persist these fields in the Wizard Context, which will be available for all steps in the running wizard. The persisted fields are referred to as **Context Variables**.
+WizarDroid will then persist these fields in the Wizard Context, which will be available for all steps in the running wizard. The persisted fields are referred to as **Context Variables**.
 
-In order to access a **Context Variable**, create an identical field in the target step. The value of this field will be bound automatically by the Wizard Context. In this case our target step will look like this:
+In order to access a **Context Variable**, create an identical field in the target step. The value of this field will be bound automatically by WizarDroid. In this case our target step will look like this:
 
     public class SummaryStep extends WizardStep {
 
