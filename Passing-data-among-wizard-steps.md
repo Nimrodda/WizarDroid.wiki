@@ -24,3 +24,4 @@ In order to access a **Context Variable**, create an identical field in the targ
         @ContextVariable
         private String lastname;
 
+**IMPORTANT: Currently WizarDroid supports only the persistence of primitive types (Int, Short, Char, String, Boolean, Long, Double, Byte, Float) and complex types which implement Serializable or Parcelable.**
