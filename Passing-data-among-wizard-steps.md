@@ -4,6 +4,8 @@ One of the core functions of a wizard framework is to allow passing of data amon
 
 This annotation tells WizarDroid that the annotated field should be persisted in the Wizard Context. This context remains even if the wizard was paused or destroyed.
 
+**NOTE:** Currently WizarDroid supports only the persistence of primitive types (Int, Short, Char, String, Boolean, Long, Double, Byte, Float) and complex types which implement Serializable or Parcelable.
+
 To pass data among wizard steps, simply annotate the fields you wish to pass on with _@ContextVariable_. For example:
 
     public class FormStep1 extends WizardStep {
@@ -23,5 +25,3 @@ In order to access a **Context Variable**, create an identical field in the targ
         private String firstname;
         @ContextVariable
         private String lastname;
-
-**IMPORTANT: Currently WizarDroid supports only the persistence of primitive types (Int, Short, Char, String, Boolean, Long, Double, Byte, Float) and complex types which implement Serializable or Parcelable.**
