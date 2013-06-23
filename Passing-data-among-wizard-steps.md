@@ -1,5 +1,3 @@
-# Introduction
-
 One of the core functions of a wizard framework is to allow passing of data among steps. In WizarDroid this can be achieved very easily. In this tutorial we will set up a simple form which will span among several steps. This tutorial source code is available [here](https://github.com/Nimrodda/WizarDroid/tree/master/wizardroid-sample).
 
 ## @ContextVariable annotation
