@@ -2,6 +2,8 @@ One of the core functions of a wizard framework is to allow passing of data amon
 
 ### @ContextVariable annotation
 
+This annotation tells WizarDroid that the annotated field should be persisted in the Wizard Context. This context remains even if the wizard was paused or destroyed.
+
 To pass data among wizard steps, simply annotate the fields you wish to pass on with _@ContextVariable_. For example:
 
     public class FormStep1 extends WizardStep {
