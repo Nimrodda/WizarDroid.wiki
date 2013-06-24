@@ -22,9 +22,9 @@ Let's say you have a step-by-step process in your app for filling up a form and 
 
 ## How does it work?
 
-WizarDroid is built using Android's Fragments and uses the Support Library to ensure compatibility with devices that use Android API 9 and above. In the core of WizarDroid, it uses FragmentManager to dynamically replace the Fragments (The "Steps") displayed in the Activity.
+WizarDroid is built on top of Android's [Fragments](http://developer.android.com/guide/components/fragments.html) and uses the [Support Library](http://developer.android.com/training/basics/fragments/support-lib.html) to ensure compatibility with devices that use Android API 9 and above. In the core of WizarDroid, it uses [FragmentManager](http://developer.android.com/reference/android/app/FragmentManager.html) to dynamically replace the Fragments i.e., the "Steps" displayed in the Activity.
 
-You start by inheriting from WizardActivity and create steps by inheriting from WizardStep. Once you have those done, you can create a WizardFlow and give it a go! You don't need to worry about persisting your data from one step to another because WizarDroid **does that for you!**
+You build your Wizard by creating an Activity which inherits from WizardActivity and steps by inheriting from WizardStep. Once those are done, you set up your wizard flow and give it a go! You don't need to worry about persisting your data from one step to another because WizarDroid **does that for you!**
 
 By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one.
 
