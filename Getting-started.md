@@ -199,8 +199,8 @@ The basic Wizard scenario:
 **That's it!** Run the application and see how it's working.
 Press the next button to go to the next step and press your phone's back button to go back one step.
 
-**This is just a simple example of what you can do with WizarDroid.
-For more complex scenarios continue to the [Advanced section](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials).**
+**This is just a very basic example of what you can do with WizarDroid.
+Carry on to the next tutorial to learn how easy it is to pass data between steps(https://github.com/Nimrodda/WizarDroid/wiki/Passing-data-between-wizard-steps).**
 
 Installation
 ------------
