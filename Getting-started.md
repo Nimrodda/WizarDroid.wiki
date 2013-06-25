@@ -6,10 +6,11 @@ Let's say you have a step-by-step process in your app for filling up a form. The
 
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
-3.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
-4.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
-5.    [Advanced usage tutorials](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials)
-6.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
+3.    [What can I do with it?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
+4.    [Getting started](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#getting-started)
+5.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
+6.    [Advanced usage tutorials](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials)
+7.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
 
 ## Why do I need it?
 
@@ -28,6 +29,13 @@ WizarDroid is built on top of Android's [Fragments](http://developer.android.com
 You build your Wizard by creating an Activity which inherits from WizardActivity and steps by inheriting from WizardStep. Once those are done, you set up your wizard flow and give it a go! You don't need to worry about persisting your data from one step to another because WizarDroid **does that for you!**
 
 By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. For instance, one way would be to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one. Otherwise, you can use it with Actionbarsherlock or whatever you want.
+
+## Key features
+
+*    No more hard coding the app's flow
+*    [Easy to pass data between steps](https://github.com/Nimrodda/WizarDroid/wiki/Passing-data-between-wizard-steps)
+*    Simple API to control app's flow
+*    Wizard state persistence
 
 ## Creating simple step-by-step Wizard
 
@@ -199,8 +207,8 @@ The basic Wizard scenario:
 **That's it!** Run the application and see how it's working.
 Press the next button to go to the next step and press your phone's back button to go back one step.
 
-**This is just a very basic example of what you can do with WizarDroid.
-Carry on to the next tutorial to learn how easy it is to [pass data between steps](https://github.com/Nimrodda/WizarDroid/wiki/Passing-data-between-wizard-steps).**
+This is just a very basic example of what you can do with WizarDroid.
+Carry on to the next tutorial to learn how easy it is to [pass data between steps](https://github.com/Nimrodda/WizarDroid/wiki/Passing-data-between-wizard-steps).
 
 Installation
 ------------
