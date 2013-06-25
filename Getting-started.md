@@ -1,6 +1,6 @@
 ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid is a lightweight Android library that addresses a feature that Android is surprisingly lacking - **Wizard Activities**. If you reached this page, rest assured **THERE IS NO BUILT IN WIZARD SUPPORT IN ANDROID** (as of writing this page).
 
-WizarDroid is built on top of Android's [Fragments](http://developer.android.com/guide/components/fragments.html) featuring state persistence, passing arguments between steps and simple API for controlling the flow of your application.
+WizarDroid is built on top of Android's [Fragments](http://developer.android.com/guide/components/fragments.html) and is compatible with Android API 9+ using Android [Support Library](http://developer.android.com/training/basics/fragments/support-lib.html). Its core features are state persistence, passing arguments between steps and simple API for controlling the flow of your application.
 
 Let's say you have a step-by-step process in your app for filling up a form. The user moves from one screen to another and normally in the last step will see a summary and confirm the input. **If your flow is hardcoded, you are doing it WRONG!**. [Wondering why?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
 
