@@ -228,4 +228,4 @@ Put the following in your pom.xml file under the dependencies element:
 License
 -------
 
-You may use WizarDroid under the terms of [MIT License](https://github.com/Nimrodda/WizarDroid/LICENSE).
+You may use WizarDroid under the terms of [MIT License](https://github.com/Nimrodda/WizarDroid/blob/master/license).
