@@ -1,6 +1,8 @@
 ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid is a lightweight Android library that addresses a feature that Android is surprisingly lacking - **Wizard Activities**. If you reached this page, rest assured **THERE IS NO BUILT IN WIZARD SUPPORT IN ANDROID** (as of writing this page).
 
-Let's say you have a step-by-step process in your app for filling up a form. The user moves from one screen to another and normally in the last screen will see a summary and confirm the input. **If your flow is hardcoded, you are doing it WRONG!** [Want to know why?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
+WizarDroid is built on top of Android's [Fragments](http://developer.android.com/guide/components/fragments.html) featuring state persistence, passing arguments between steps and simple API for controlling the flow of your application.
+
+Let's say you have a step-by-step process in your app for filling up a form. The user moves from one screen to another and normally in the last step will see a summary and confirm the input. **If your flow is hardcoded, you are doing it WRONG!**. [Wondering why?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
 
 1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
@@ -11,11 +13,11 @@ Let's say you have a step-by-step process in your app for filling up a form. The
 
 ## Why do I need it?
 
-*    **Scalability** - centralize your app's flow in one place and minimize the chances to create new bugs in your app!
+*    **Scalability** - centralize your app's flow in one place using industry best practices; it's easier to modify afterward when needed and most important minimizes the chances to create new bugs in your app.
 
-*    **Simplicity** - use one activity to do more stuff! It looks good, it works faster and it's clean.
+*    **Simplicity** - it's super easy to set up. Need to pass data from one step to another? piece of cake! no hard coding anymore!
 
-*    **Persistence** - WizarDroid takes care of your steps' persistence so you don't need to worry about it.
+*    **State Persistence** - whether the activity was paused or destroyed, WizarDroid knows where to continue.
 
 *    **Seamless** - depending on another activity in your wizard? For instance, taking a picture? No problems, WizarDroid will continue the wizard from where it stopped once the supporting activity finished its job.
 
@@ -25,9 +27,9 @@ WizarDroid is built on top of Android's [Fragments](http://developer.android.com
 
 You build your Wizard by creating an Activity which inherits from WizardActivity and steps by inheriting from WizardStep. Once those are done, you set up your wizard flow and give it a go! You don't need to worry about persisting your data from one step to another because WizarDroid **does that for you!**
 
-By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. The most common way is to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one.
+By default WizarDroid has built in support for the phone's back button to go back to previous steps. It is up to you to define how the wizard progresses from one step to the next. For instance, one way would be to have a global Next button in the main activity's layout which will signal the wizard that the current step is complete and proceed to the next one. Otherwise, you can use it with Actionbarsherlock or whatever you want.
 
-## Getting started
+## Creating simple step-by-step Wizard
 
 The basic Wizard scenario:
 
