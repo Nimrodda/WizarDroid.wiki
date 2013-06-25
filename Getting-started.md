@@ -8,9 +8,8 @@ Let's say you have a step-by-step process in your app for filling up a form. The
 2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#how-does-it-work)
 3.    [What can I do with it?](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#how-does-it-work)
 4.    [Basic usage tutorial](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#creating-simple-step-by-step-wizard)
-5.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
-6.    [Advanced usage tutorials](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials)
-7.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#license)
+5.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#installation)
+6.    [License](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#license)
 
 ## Why do I need it?
 
