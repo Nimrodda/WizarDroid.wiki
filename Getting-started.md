@@ -4,9 +4,9 @@ WizarDroid is built on top of Android's [Fragments](http://developer.android.com
 
 Let's say you have a step-by-step process in your app for filling up a form. The user moves from one screen to another and normally in the last step will see a summary and confirm the input. **If your flow is hardcoded, you are doing it WRONG!**. [Wondering why?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
 
-1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#why-do-i-need-it)
-2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
-3.    [What can I do with it?](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#how-does-it-work)
+1.    [Why do I need it?](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#why-do-i-need-it)
+2.    [How does it work?](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#how-does-it-work)
+3.    [What can I do with it?](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#how-does-it-work)
 4.    [Basic usage tutorial](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#creating-simple-step-by-step-wizard)
 5.    [Installation and Download](https://github.com/Nimrodda/WizarDroid/wiki/Introduction#installation)
 6.    [Advanced usage tutorials](https://github.com/Nimrodda/WizarDroid/wiki/Tutorials)
