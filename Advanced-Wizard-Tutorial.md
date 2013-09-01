@@ -23,9 +23,9 @@ This tutorial demonstrates a form implemented in a couple of steps and WizarDroi
 * Annotate steps fields which you'd like WizarDroid to persist with [@ContextVariable](Passing-data-between-wizard-steps)
 
 ###1.	Wizard Layout
-Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#Wizard-Layout).
+Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#1---Wizard-Layout).
 ###2.	Inherting from WizardFragment
-Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#Inheriting-from-WizardFragment).
+Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#2---Inheriting-from-WizardFragment).
 
 ###3.	Steps Layout
 
