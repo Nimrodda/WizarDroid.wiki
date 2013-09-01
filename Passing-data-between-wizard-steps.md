@@ -1,4 +1,15 @@
-One of the core functions of a wizard framework is to allow passing of data among steps. In WizarDroid this can be achieved very easily. In this tutorial we will set up a simple form which will span among several steps. This tutorial source code is available [here](https://github.com/Nimrodda/WizarDroid/tree/master/wizardroid-sample).
+# ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid
+
+* [Overview and License](Gettings-Started)
+* [Build and Usage](Build-and-Usage)
+* Simple wizard tutorial
+* [Advanced wizard tutorial](Advanced-Wizard-Tutorial)
+* [API Documentation](API-Documentation)
+
+------
+
+# Passing Data Between Steps
+One of the core functions of a wizard framework is to allow passing of data among steps. In WizarDroid this can be achieved very easily. In this tutorial we will set up a simple form which will span among several steps. Check out the sample project for a [complete example](https://github.com/Nimrodda/WizarDroid/tree/master/wizardroid-sample).
 
 ### @ContextVariable annotation
 
@@ -17,7 +28,7 @@ To pass data among wizard steps, simply annotate the fields you wish to pass on 
 
 WizarDroid will then persist these fields in the Wizard Context, which will be available for all steps in the running wizard. The persisted fields are referred to as **Context Variables**.
 
-In order to access a **Context Variable**, create an identical field in the target step. The value of this field will be bound automatically by WizarDroid. In this case our target step will look like this:
+In order to access a **Context Variable**, you **MUST** have same field names and types in the target step. The value of this field will be bound automatically by WizarDroid. In this case our target step will look like this:
 
     public class SummaryStep extends WizardStep {
 
