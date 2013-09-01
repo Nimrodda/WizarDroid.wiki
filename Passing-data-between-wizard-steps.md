@@ -15,7 +15,7 @@ One of the core functions of a wizard framework is to allow passing of data amon
 
 This annotation tells WizarDroid that the annotated field should be persisted in the Wizard Context. This context remains even if the wizard was paused or destroyed.
 
-**NOTE:** Currently WizarDroid supports only the persistence of **primitive types** ( _Int_, _Short_, _Char_, _String_, _Boolean_, _Long_, _Double_, _Byte_, _Float_) and **complex** types which implement _Serializable_ or _Parcelable_. Arrays are currently not supported.
+**NOTE:** Currently WizarDroid supports only the persistence of **primitive types** ( _Int_, _Short_, _Char_, _String_, _Boolean_, _Long_, _Double_, _Byte_, _Float_), _Date_ and **complex** types which implement _Serializable_ or _Parcelable_. Arrays are currently not supported.
 
 To pass data among wizard steps, simply annotate the fields you wish to pass on with _@ContextVariable_. For example:
 
