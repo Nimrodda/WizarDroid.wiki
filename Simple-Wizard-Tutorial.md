@@ -1,6 +1,6 @@
 # ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid
 
-* [Overview and License](Gettings-Started)
+* [Overview and License](Getting-Started)
 * [Build and Usage](Build-and-Usage)
 * Simple wizard tutorial
 * [Advanced wizard tutorial](Advanced-Wizard-Tutorial)
@@ -80,7 +80,7 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 
     </RelativeLayout>
 
-###2.	Creating the wizard by inheriting from WizardFragment
+###2.	Inheriting from WizardFragment
 
 	public class TutorialWizard extends WizardFragment {
 
@@ -151,7 +151,7 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 	    }
 	}
 
-Each Wizard inherits from WizardFragment and then have access to *wizard* field, which is the engine driving the wizard. The most important methods are *wizard.goNext()* and *wizard.goBack()* which control the flow of the wizard. [Learn more]().
+Each Wizard inherits from WizardFragment and then have access to *wizard* field, which is the engine driving the wizard. The most important methods are *wizard.goNext()* and *wizard.goBack()* which control the flow of the wizard. [Learn more](API-Documentation).
 
 ###3.	Steps Layout
 

@@ -1,9 +1,9 @@
 # ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid
 
-* [Overview and License](Gettings-Started)
+* [Overview and License](Getting-Started)
 * [Build and Usage](Build-and-Usage)
-* Simple wizard tutorial
-* [Advanced wizard tutorial](Advanced-Wizard-Tutorial)
+* [Simple wizard tutorial](Simple-Wizard-Tutorial)
+* Advanced wizard tutorial
 * [API Documentation](API-Documentation)
 
 ------
@@ -20,12 +20,12 @@ This tutorial demonstrates a form implemented in a couple of steps and WizarDroi
 * Create a Fragment that inherits from **WizardFragment** and override *onSetup()* to define the wizard's flow
 * Set up the layout for each step (or reuse the same layout and dynamically modify its content)
 * Create your Wizard's steps by inheriting from **WizardStep** and override *onExit(int exitCode)* to do some work before proceeding to the next step
-* Annotate steps fields which you'd like WizarDroid to persist with [@ContextVariable]()
+* Annotate steps fields which you'd like WizarDroid to persist with [@ContextVariable](Passing-data-between-wizard-steps)
 
 ###1.	Wizard Layout
-Same as in [Simple Wizard Tutorial]().
+Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#Wizard-Layout).
 ###2.	Inherting from WizardFragment
-Same as in [Simple Wizard Tutorial]().
+Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#Inheriting-from-WizardFragment).
 
 ###3.	Steps Layout
 
@@ -140,7 +140,7 @@ In the second and last step we will have a summary of the input from the previou
 	    }
 	}
 
-By annotating a field with @ContextVariable, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more]() about passing data between steps. Next, we override *onExit(int exitCode)* and depending on the *exitCode* we bind the input we received to the step's fields. 
+By annotating a field with @ContextVariable, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more](Passing-data-between-wizard-steps) about passing data between steps. Next, we override *onExit(int exitCode)* and depending on the *exitCode* we bind the input we received to the step's fields. 
 
 **FormStep2**
 

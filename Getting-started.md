@@ -1,9 +1,12 @@
 # ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid
 
 * Overview and License
-* [Build and Usage](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#installation)
-* [Simple wizard tutorial](https://github.com/Nimrodda/WizarDroid/wiki/Getting-started#creating-simple-step-by-step-wizard)
+* [Build and Usage](Build-and-Usage)
+* [Simple wizard tutorial](Simple-Wizard-Tutorial)
+step-wizard)
 * [Advanced wizard tutorial]()
+* [API Documentation](API-Documentation)
+
 ---
 
 # Overview
