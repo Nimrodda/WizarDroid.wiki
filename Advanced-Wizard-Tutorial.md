@@ -3,7 +3,9 @@
 * [Overview and License](Getting-Started)
 * [Build and Usage](Build-and-Usage)
 * [Simple wizard tutorial](Simple-Wizard-Tutorial)
+* [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout)
 * Advanced wizard tutorial
+* [WizarDroid Context](WizarDroid-Context)
 * [API Documentation](API-Documentation)
 
 ------
@@ -16,18 +18,15 @@ This tutorial demonstrates a form implemented in a couple of steps and WizarDroi
 
 ![Form Wizard](img/wizardroid-sample-step1.png)
 
-* Set up the layout for the wizard
-* Create a Fragment that inherits from **WizardFragment** and override *onSetup()* to define the wizard's flow
+* Create a Fragment that inherits from **BasicWizardLayout** and override *onSetup()* to define the wizard's flow
 * Set up the layout for each step (or reuse the same layout and dynamically modify its content)
 * Create your Wizard's steps by inheriting from **WizardStep** and override *onExit(int exitCode)* to do some work before proceeding to the next step
-* Annotate steps fields which you'd like WizarDroid to persist with [@ContextVariable](Passing-data-between-wizard-steps)
+* Annotate steps fields which you'd like WizarDroid to persist in its context with [@ContextVariable](WizarDroid-Context)
 
-###1.	Wizard Layout
-Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#1---Wizard-Layout).
-###2.	Inherting from WizardFragment
+###1.	Inherting from WizardFragment
 Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#2---Inheriting-from-WizardFragment).
 
-###3.	Steps Layout
+###2.	Steps Layout
 
 **FormStep1**
 
@@ -88,18 +87,26 @@ In the second and last step we will have a summary of the input from the previou
 	            android:id="@+id/lastname"/>
 	</LinearLayout>
 
-###4.    Creating the steps by inheriting from WizardStep
+###3.    Creating the steps by inheriting from WizardStep
 
 **FormStep1**
 
 
 	public class FormStep1 extends WizardStep {
-
-	    //Tell WizarDroid to persist these fields for next steps
+	
+	    /**
+	     * Tell WizarDroid that these are context variables.
+	     * These values will be automatically bound to any field annotated with {@link ContextVariable}.
+	     * NOTE: Context Variable names are unique and therefore must
+	     * have the same name wherever you wish to use them.
+	     */
 	    @ContextVariable
 	    private String firstname;
 	    @ContextVariable
 	    private String lastname;
+	
+	    EditText firstnameEt;
+	    EditText lastnameEt;
 	
 	    //You must have an empty constructor for every step
 	    public FormStep1() {
@@ -110,19 +117,29 @@ In the second and last step we will have a summary of the input from the previou
 	    public View onCreateView(LayoutInflater inflater, ViewGroup container,
 	                             Bundle savedInstanceState) {
 	        View v = inflater.inflate(R.layout.step_form, container, false);
+	        //Get reference to the textboxes
+	        firstnameEt = (EditText) v.findViewById(R.id.firstnameField);
+	        lastnameEt = (EditText) v.findViewById(R.id.lastnameField);
+	
+	        //and set default values by using Context Variables
+	        firstnameEt.setText(firstname);
+	        lastnameEt.setText(lastname);
 	
 	        return v;
 	    }
 	
-	    //Called whenever the wizard proceeds to the next step or goes back to the previous step
+	    /**
+	     * Called whenever the wizard proceeds to the next step or goes back to the previous step
+	     */
+	
 	    @Override
 	    public void onExit(int exitCode) {
 	        switch (exitCode) {
 	            case WizardStep.EXIT_NEXT:
-					bindDataFields();
+	                bindDataFields();
 	                break;
 	            case WizardStep.EXIT_PREVIOUS:
-					//Do nothing...
+	                //Do nothing...
 	                break;
 	        }
 	    }
@@ -130,9 +147,6 @@ In the second and last step we will have a summary of the input from the previou
 	    private void bindDataFields() {
 	        //Do some work
 	        //...
-	        EditText firstnameEt = (EditText) getActivity().findViewById(R.id.firstnameField);
-	        EditText lastnameEt = (EditText) getActivity().findViewById(R.id.lastnameField);
-	
 	        //The values of these fields will be automatically stored in the wizard context
 	        //and will be populated in the next steps only if the same field names are used.
 	        firstname = firstnameEt.getText().toString();
@@ -140,7 +154,8 @@ In the second and last step we will have a summary of the input from the previou
 	    }
 	}
 
-By annotating a field with @ContextVariable, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more](Passing-data-between-wizard-steps) about passing data between steps. Next, we override *onExit(int exitCode)* and depending on the *exitCode* we bind the input we received to the step's fields. 
+
+By annotating a field with *@ContextVariable*, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more](WizarDroid-Context) about passing data between steps. Next, we override *onExit(int exitCode)* and depending on the *exitCode* we bind the input we received to the step's fields. 
 
 **FormStep2**
 
@@ -148,6 +163,12 @@ In this step we will show a summary of the input we received in the previous ste
 
 	public class FormStep2 extends WizardStep {
 	
+	    /**
+	     * Tell WizarDroid that these are context variables.
+	     * These values will be automatically bound to any field annotated with {@link ContextVariable}.
+	     * NOTE: Context Variable names are unique and therefore must
+	     * have the same name wherever you wish to use them.
+	     */
 	    @ContextVariable
 	    private String firstname;
 	    @ContextVariable
@@ -165,10 +186,10 @@ In this step we will show a summary of the input we received in the previous ste
 	        View v = inflater.inflate(R.layout.step_summary, container, false);
 	        TextView firstnameTv = (TextView) v.findViewById(R.id.firstname);
 	        TextView lastnameTv = (TextView) v.findViewById(R.id.lastname);
-			
+	
 	        //WizarDroid will automatically inject the values for these fields
-			//so we can simply set the text views
-			firstnameTv.setText(firstname);
+	        //so we can simply set the text views
+	        firstnameTv.setText(firstname);
 	        lastnameTv.setText(lastname);
 	
 	        return v;
@@ -177,4 +198,3 @@ In this step we will show a summary of the input we received in the previous ste
 
 **That's it!** Run the application and see how it's working.
 
-Now you that you get the idea how WizarDroid works, you can proceed to the [API documentation](API-Documentation).

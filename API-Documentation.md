@@ -3,7 +3,9 @@
 * [Overview and License](Getting-Started)
 * [Build and Usage](Build-and-Usage)
 * [Simple wizard tutorial](Simple-Wizard-Tutorial)
+* [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout)
 * [Advanced wizard tutorial](Advanced-Wizard-Tutorial)
+* [WizarDroid Context](WizarDroid-Context)
 * API Documentation
 
 ---
