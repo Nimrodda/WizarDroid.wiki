@@ -12,7 +12,7 @@
 
 # Simple Wizard Tutorial
 
-This tutorial demonstrates a simple case scenario where the wizard is only providing information in a couple of steps. WizarDroid comes with a basic built-in Wizard layout that can be used. The layout consists of two buttons, 'Next' and 'Back', which are located at the bottom of the screen. See [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout) If you wish to create your own custom wizard layout.
+This tutorial demonstrates a simple case scenario where the wizard is only providing information in a couple of steps. WizarDroid comes with a basic built-in Wizard layout that can be used. The layout consists of two buttons, with default labels: 'Next' and 'Back' (configurable if needed) located at the bottom of the screen. See [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout) If you wish to create your own custom wizard layout.
 
 <img src="img/basic-wizard-layout.PNG" alt="Basic Wizard Layout" width="200" /> 
 
@@ -38,6 +38,11 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 	    //using WizardFlow.Builder as shown in this example
 	    @Override
 	    public WizardFlow onSetup() {
+			/* Optionally, you can set different labels for the control buttons
+	        setNextButtonLabel("Advance");
+	        setBackButtonLabel("Return");
+	        setFinishButtonLabel("Finalize"); */
+
 	        return new WizardFlow.Builder()
 	                .addStep(TutorialStep1.class)           //Add your steps in the order you want them
 	                .addStep(TutorialStep2.class)           //to appear and eventually call create()
@@ -45,7 +50,11 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 	    }
 	}
 
-Since we are using the built-in wizard layout, there is no need to handle *onClick()* event for the wizard control buttons. In this scenario we just display text without any input given from the user. Make sure to check out the advanced tutorial to learn how to handle input.
+Since we are using the built-in wizard layout, there is no need to handle *onClick()* event for the wizard control buttons. In this scenario we just display text without any input given from the user. Make sure to check out the [Advanced wizard tutorial](Advanced-Wizard-Tutorial) to learn how to handle input.
+
+#####1.A.    Buttons Labels
+
+You can change the default buttons' labels by calling *setNextButtonLabel(string)*, *setBackButtonLabel(string)*, *setFinishButtonLabel(string)* in *onSetup()*.
 
 ###2.	Steps Layout
 
