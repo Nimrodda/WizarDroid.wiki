@@ -28,7 +28,7 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 	public class TutorialWizard extends BasicWizardLayout {
 	
 	    /**
-	     * Note that we inherit from {@link android.support.v4.app.Fragment} and therefore must have an empty constructor
+	     * Note that initially BasicWizardLayout inherits from {@link android.support.v4.app.Fragment} and therefore you must have an empty constructor
 	     */
 	    public TutorialWizard() {
 	        super();
@@ -65,7 +65,7 @@ For simplicity, we will re-use the same layout for all the steps and dynamically
             android:textSize="20dp"/>
     </LinearLayout>
 
-###3.    Creating the steps by inheriting from
+###3.    Creating the steps by inheriting from WizardStep
 
 **TutorialStep1**
 
