@@ -1,9 +1,9 @@
 # ![WizarDroid logo](http://s16.postimg.org/5zo7z6ib5/wizardroid_icon.png)WizarDroid
 
-* [Overview and License](wiki/Getting-Started)
-* [Build and Usage](wiki/Build-and-Usage)
-* [Simple wizard tutorial](wiki/Simple-Wizard-Tutorial)
-* [Creating Custom Wizard Layout](wiki/Creating-Custom-Wizard-Layout)
-* [Advanced wizard tutorial](wiki/Advanced-Wizard-Tutorial)
-* [WizarDroid Context](wiki/WizarDroid-Context)
-* [API Documentation](wiki/API-Documentation)
+* [Overview and License](Getting-Started)
+* [Build and Usage](Build-and-Usage)
+* [Simple wizard tutorial](Simple-Wizard-Tutorial)
+* [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout)
+* [Advanced wizard tutorial](Advanced-Wizard-Tutorial)
+* [WizarDroid Context](WizarDroid-Context)
+* [API Documentation](API-Documentation)
