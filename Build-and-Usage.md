@@ -12,7 +12,9 @@
 # Build and Usage
 
 ### Gradle
-Build is done using [Gradle](http://www.gradle.org/) (as of Google I/O 2013: Android new build system). [Learn more](http://tools.android.com).
+Build is done using [Gradle](http://www.gradle.org/) (as of Google I/O 2013: Android new build system). [Learn more](http://tools.android.com). 
+
+**NOTE: [ANDROID_HOME](http://books.sonatype.com/mvnref-book/reference/android-dev-sect-config-build.html) environment variable MUST be set for Gradle build to work.**
 
 Run the following from the project's root folder:
 
