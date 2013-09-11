@@ -99,8 +99,5 @@ First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). 
 	}
 
 
-
-**NOTE:** WizarDroid depends on _support-library-v4_ r18. In order to successfully built WizarDroid, you have to install '_Android Support Repository_' in [Android SDK Manager](http://developer.android.com/tools/support-library/setup.html). 
-
 ## Download pre-compiled binary
 Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/) and reference it from your project. [Check out](Build-and-Usage#Gradle-local-file-dependency) how reference it with Gradle.
