@@ -1,2 +1,1 @@
-
-# API Documentation
+Coming soon
