@@ -1,6 +1,3 @@
-
-# Creating Custom Wizard Layout
-
 In some cases you will want to create your own custom wizard layout. This is very simple to implement with WizarDroid. All you have to do is extend **WizardFragment** and set up a layout for the wizard. The following tutorial will guide you through the process.
 
 * Set up the layout for the wizard
