@@ -31,7 +31,7 @@ Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml
 1. Download and install [Gradle 1.7+](http://www.gradle.org/docs/current/userguide/installation.html)
 2. Download and install [Maven 3+](http://maven.apache.org/download.cgi) (*Not sure if this is needed*)
 3. Configure [ANDROID_HOME](http://books.sonatype.com/mvnref-book/reference/android-dev-sect-config-build.html) environment variable 
-4. Install _Android Support Repository_ in [Android SDK Manager](http://developer.android.com/tools/support-library/setup.html).
+4. Install [Android Support Repository](http://developer.android.com/tools/support-library/setup.html). in _Android SDK Manager_
 
 Run `gradle assemble` from the project's root folder.
 
