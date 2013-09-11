@@ -41,7 +41,7 @@ This will build the library in `.aar` format and then place it in `wizardroid-co
 
 You can include `wizardroid-core` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
 
-First, make sure you fulfil the [prerequisites](#prerequisites). Then, there are 3 files which you need to modify to look like these:
+First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). Then, there are 3 files which you need to modify to look like these:
 
 **project-root-dir/settings.gradle**:
 
