@@ -1,18 +1,16 @@
-* [Quick intro to Android's new build system - Gradle](gradle---androids-new-build-system)
-* [Download pre-compiled binary](sourceforge)
-* WizarDroid's Maven Dependency
-* Build from source with Gradle
-
-### Gradle - Android's new build system
+* [WizarDroid's Maven Dependency](#)
+* [Build from source with Gradle](#)
+* [Include WizarDroid as a sub Gradle module](#)
+* [Download pre-compiled binary](#)
 
 WizarDroid build is done via Gradle. As of Google I/O 2013, Android has a [new build system](http://tools.android.com/tech-docs/new-build-system/user-guide) mechanism via [Gradle](http://www.gradle.org/), replacing Ant/Maven.
 
 
+## WizarDroid on Maven Central Repository
 
-### WizarDroid on Maven Central Repository
+### Gradle
 
-**Gradle:**
-Include the following in your _build.gradle_:
+If you are already using Gradle to build your project then this is going to be very easy. Just include the following in your project's `build.gradle` and WizarDroid library will be downloaded automatically from Maven Central repository.
 
     repositories {
         mavenCentral()
@@ -22,36 +20,80 @@ Include the following in your _build.gradle_:
         compile 'org.codepond.android.wizardroid:wizardroid-core:1.0.0'
     }
 
-**Maven:**
-Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml` without some manual work beforehand. (Tutorial coming soon...)
+### Maven
 
-### Build from source with Gradle
+Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml` without some manual work beforehand. Since WizarDroid uses the latest _support-library-v4 r18_ which is not available in Maven Central Repository. (Tutorial coming soon...)
 
-**Pre-requisites**
+## Build from source with Gradle
+
+### Prerequisites
 
 1. Download and install [Gradle 1.7+](http://www.gradle.org/docs/current/userguide/installation.html)
-2. Download and install [Maven 3+](http://maven.apache.org/download.cgi)
-
-**NOTE: [ANDROID_HOME](http://books.sonatype.com/mvnref-book/reference/android-dev-sect-config-build.html) environment variable MUST be set for Gradle build to work.**
+2. Download and install [Maven 3+](http://maven.apache.org/download.cgi) (*Not sure if this is needed*)
+3. Configure [ANDROID_HOME](http://books.sonatype.com/mvnref-book/reference/android-dev-sect-config-build.html) environment variable 
+4. Install '_Android Support Repository_' in [Android SDK Manager](http://developer.android.com/tools/support-library/setup.html).
 
 Run `gradle assemble` from the project's root folder.
 
-This will build the library in `.aar` format and then place it in _wizardroid-core/build/libs_. You can then copy it from there to your project's `libs` folder, in case your project build isn't done with Gradle. 
+This will build the library in `.aar` format and then place it in `wizardroid-core/build/libs`. You can then copy it from there to your project's `libs` folder and reference it from your project. 
 
-Otherwise, in case you build your project with Gradle, you can include `wizardroid-core` folder as a subproject of your project's and update the dependency in both _settings.gradle_ and _build.gradle_ as follows:
+### Including WizarDroid as a sub Gradle module
 
-*settings.gradle*:
+You can include `wizardroid-core` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
 
-    include ':wizardroid-core'
+First, make sure you fulfil the [prerequisites](#prerequisites). Then, there are 3 files which you need to modify to look like these:
+
+**project-root-dir/settings.gradle**:
+
+	include ':wizardroid-core'
+	include ':app-dir'
 
 
-**Build.gradle**:
+**project-root-dir/build.gradle**:
 
-    dependencies {
-        compile project(':wizardroid-core')
-}
+	
+	buildscript {
+	    repositories {
+	        mavenCentral()
+	    }
+	    dependencies {
+	        classpath 'com.android.tools.build:gradle:0.5.+'
+	    }
+	}
+	
+	allprojects {
+	    version = "1.0.0"
+	    group = "com.example"
+	}
+	
+	subprojects {
+	    repositories {
+	        mavenCentral()
+	    }
+	}
+
+**project-root-dir/app-dir/build.gradle**:
+
+	apply plugin: 'android'
+	
+	android {
+	    compileSdkVersion 18
+	    buildToolsVersion "18.0.1"
+	
+	    defaultConfig {
+	        minSdkVersion 14
+	        targetSdkVersion 18
+	    }
+	}
+	
+	dependencies {
+	    compile 'com.android.support:support-v4:18.0.0'
+	    compile project(':wizardroid-core')
+	}
+
+
 
 **NOTE:** WizarDroid depends on _support-library-v4_ r18. In order to successfully built WizarDroid, you have to install '_Android Support Repository_' in [Android SDK Manager](http://developer.android.com/tools/support-library/setup.html). 
 
-### SourceForge
+## Download pre-compiled binary
 Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/).
