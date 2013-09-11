@@ -1,6 +1,3 @@
-
-# Advanced wizard tutorial
-
 This tutorial demonstrates a form implemented in a couple of steps and WizarDroid built-in persistence via Reflection.
 
     * The source code for this tutorial is available on GitHub under wizardroid-sample folder
