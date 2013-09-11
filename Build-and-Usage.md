@@ -37,6 +37,13 @@ Run `gradle assemble` from the project's root folder.
 
 This will build the library in `.aar` format and then place it in `wizardroid-core/build/libs`. You can then copy it from there to your project's `libs` folder and reference it from your project. 
 
+### Gradle local file dependency
+To reference it with Gradle you need to add the following to your project's _build.gradle_:
+
+	dependencies {
+		compile files('libs/wizardroid-core.aar')
+	}
+
 ### Including WizarDroid as a sub Gradle module
 
 You can include `wizardroid-core` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
@@ -96,4 +103,4 @@ First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). 
 **NOTE:** WizarDroid depends on _support-library-v4_ r18. In order to successfully built WizarDroid, you have to install '_Android Support Repository_' in [Android SDK Manager](http://developer.android.com/tools/support-library/setup.html). 
 
 ## Download pre-compiled binary
-Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/).
+Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/) and reference it from your project. [Check out](Build-and-Usage#Gradle-local-file-dependency) how reference it with Gradle.
