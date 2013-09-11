@@ -1,6 +1,3 @@
-
-# Simple Wizard Tutorial
-
 This tutorial demonstrates a simple case scenario where the wizard is only providing information in a couple of steps. WizarDroid comes with a basic built-in Wizard layout that can be used. The layout consists of two buttons, with default labels: 'Next' and 'Back' (configurable if needed) located at the bottom of the screen. See [Creating Custom Wizard Layout](Creating-Custom-Wizard-Layout) If you wish to create your own custom wizard layout.
 
 <img src="img/basic-wizard-layout.PNG" alt="Basic Wizard Layout" width="200" /> 
