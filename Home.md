@@ -1,6 +1,3 @@
-
-# Overview
-
 WizarDroid is a lightweight Android library, developed by CodePond.org, that addresses a feature that Android is surprisingly missing, Wizards.
 WizarDroid is built on top of Android's [ViewPager](http://developer.android.com/reference/android/support/v4/view/ViewPager.html) and is compatible with Android API 9+ using Android [Support Library](http://developer.android.com/training/basics/fragments/support-lib.html).
 
