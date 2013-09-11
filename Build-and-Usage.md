@@ -1,7 +1,7 @@
-* [WizarDroid's Maven Dependency](#)
-* [Build from source with Gradle](#)
-* [Include WizarDroid as a sub Gradle module](#)
-* [Download pre-compiled binary](#)
+* [WizarDroid's Maven Dependency](#wizardroid-on-maven-central-repository)
+* [Build from source with Gradle](#build-from-source-with-gradle)
+* [Include WizarDroid as a sub Gradle module](#including-wizardroid-as-a-sub-gradle-module)
+* [Download pre-compiled binary](#download-pre-compiled-binary)
 
 WizarDroid build is done via Gradle. As of Google I/O 2013, Android has a [new build system](http://tools.android.com/tech-docs/new-build-system/user-guide) mechanism via [Gradle](http://www.gradle.org/), replacing Ant/Maven.
 
