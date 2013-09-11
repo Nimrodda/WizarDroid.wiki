@@ -1,5 +1,3 @@
-
-# WizarDroid Context
 One of the core functions of a wizard framework is to allow passing of data among steps. In WizarDroid this can be achieved very easily. In this tutorial we will set up a simple form which will span among several steps. Check out the sample project for a [complete example](https://github.com/Nimrodda/WizarDroid/tree/master/wizardroid-sample).
 
 Using WizarDroid Context is useful when you wish to pass data from the hosting Activity/Fragment to the wizard steps or to pass data from one step to another. To do so, you annotate field variables with *@ContextVariable*.
