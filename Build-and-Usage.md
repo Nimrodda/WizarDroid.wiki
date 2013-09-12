@@ -17,7 +17,7 @@ If you are already using Gradle to build your project then this is going to be v
     }
 
     dependencies {
-        compile 'org.codepond.android.wizardroid:wizardroid-core:1.0.0'
+        compile 'org.codepond:wizardroid:1.0.0'
     }
 
 ### Maven
