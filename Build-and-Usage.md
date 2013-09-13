@@ -35,7 +35,7 @@ Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml
 
 Run `gradle assemble` from the project's root folder.
 
-This will build the library in `.aar` format and then place it in `wizardroid-core/build/libs`. You can then copy it from there to your project's `libs` folder and reference it from your project. 
+This will build the library in `.aar` format and then place it in `wizardroid/build/libs`. You can then copy it from there to your project's `libs` folder and reference it from your project. 
 
 ### Gradle local file dependency
 To reference it with Gradle you need to add the following to your project's _build.gradle_:
@@ -46,13 +46,13 @@ To reference it with Gradle you need to add the following to your project's _bui
 
 ### Including WizarDroid as a sub Gradle module
 
-You can include `wizardroid-core` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
+You can include `wizardroid` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
 
 First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). Then, there are 3 files which you need to modify to look like these:
 
 **project-root-dir/settings.gradle**:
 
-	include ':wizardroid-core'
+	include ':wizardroid'
 	include ':app-dir'
 
 
@@ -95,7 +95,7 @@ First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). 
 	
 	dependencies {
 	    compile 'com.android.support:support-v4:18.0.0'
-	    compile project(':wizardroid-core')
+	    compile project(':wizardroid')
 	}
 
 
