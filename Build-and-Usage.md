@@ -2,7 +2,7 @@
 * [Build from source with Gradle](Build-and-Usage#build-from-source-with-gradle)
 * [Include WizarDroid as a sub Gradle module](Build-and-Usage#including-wizardroid-as-a-sub-gradle-module)
 * [Download pre-compiled binary](Build-and-Usage#download-pre-compiled-binary)
-* [Configuring Proguard to work with WizarDroid](Build-and-Usage#Configuring-Proguard-to-work-with-WizarDroid)
+* [Configuring Proguard to work with WizarDroid](Build-and-Usage#configuring-proguard-to-work-with-wizardroid)
 
 WizarDroid build is done via Gradle. As of Google I/O 2013, Android has a [new build system](http://tools.android.com/tech-docs/new-build-system/user-guide) mechanism via [Gradle](http://www.gradle.org/), replacing Ant/Maven.
 
