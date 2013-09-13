@@ -108,6 +108,6 @@ First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). 
 
 ## Download pre-compiled binary
 
-**Please read the [WARNING](build-and-usage#WARNING) before you continue.**
+**Please read the [WARNING](build-and-usage#warning) before you continue.**
 
 Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/) and reference it from your project. [Check out](Build-and-Usage#Gradle-local-file-dependency) how reference it with Gradle.
