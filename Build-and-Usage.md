@@ -48,7 +48,7 @@ This will build the library in `.aar` format and then place it in `wizardroid/bu
 To reference it with Gradle you need to add the following to your project's _build.gradle_:
 
 	dependencies {
-		compile files('libs/wizardroid-core.aar')
+		compile files('libs/wizardroid.aar')
 	}
 
 ### Including WizarDroid as a sub Gradle module
