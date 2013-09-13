@@ -26,6 +26,8 @@ Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml
 
 ## Build from source with Gradle
 
+**ATTENTION! Building WizarDroid from source to produce its binary `.aar` for referencing it locally via gradle's** `compile files('libs/wizardroid.aar')` **is NOT yet supported by Gradle. See [reported issue](https://code.google.com/p/android/issues/detail?id=55863) for more details. Currently, the easiest way is to use the [Maven Central dependency](Build-and-Usage#wizardroid-on-maven-central-repository) or include WizarDroid as [sub module](Build-and-Usage#including-wizardroid-as-a-sub-gradle-module).**
+
 ### Prerequisites
 
 1. Download and install [Gradle 1.7+](http://www.gradle.org/docs/current/userguide/installation.html)
