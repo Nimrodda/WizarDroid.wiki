@@ -141,7 +141,7 @@ In the second and last step we will have a summary of the input from the previou
 	}
 
 
-By annotating a field with *@ContextVariable*, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more](WizarDroid-Context) about passing data between steps. Next, we override *onExit(int exitCode)* and depending on the *exitCode* we bind the input we received to the step's fields. 
+By annotating a field with *@ContextVariable*, we tell WizarDroid that we want this field to be available also for the next steps. [Learn more](WizarDroid-Context) about passing data between steps. Next, we override *[onExit(int exitCode)](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_step.html#a00b9220238770ab5f9f9f6e49d4b67cd)* and depending on the *[exitCode](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_step.html#af27d3100ae63a48af4b7b110c4b29cdb)* we bind the input we received to the step's fields. 
 
 **FormStep2**
 
