@@ -1,7 +1,7 @@
-In some cases you will want to create your own custom wizard layout. This is very simple to implement with WizarDroid. All you have to do is extend **WizardFragment** and set up a layout for the wizard. The following tutorial will guide you through the process.
+In some cases you will want to create your own custom wizard layout. This is very simple to implement with WizarDroid. All you have to do is extend **[WizardFragment](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html)** and set up a layout for the wizard. The following tutorial will guide you through the process.
 
 * Set up the layout for the wizard
-* Create a Fragment that inherits from **WizardFragment** and override *onSetup()* to define the wizard's flow
+* Create a Fragment that inherits from **[WizardFragment](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html)** and override *[onSetup()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html#a1cab74608d86fe37163d7465d2bda988)* to define the wizard's flow
 
 ###1.	Wizard Layout
 
@@ -65,7 +65,7 @@ WizarDroid is built on top of Android's [ViewPager](http://developer.android.com
 
 ###2.	Inheriting from WizardFragment
 
-The next step in creating your own custom wizard layout is to inherit from **WizardFragment** and wire your controls events to make calls to WizarDroid API through the inherited *wizard* field. Call method *goNext()* and *goBack()* accordingly. [Learn more](API-Documentation) about WizarDroid API.
+The next step in creating your own custom wizard layout is to inherit from **[WizardFragment](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html)** and wire your controls events to make calls to WizarDroid API through the inherited *[wizard](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html)* field member. Call method *[goNext()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a5d822f5eb8a4e5df02c0336d7872d84a)* and *[goBack()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a1a1e45fed5cc547f1927db2b7401fe7b)* accordingly. Refer to [Wizard](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html) for more info about other useful methods.
 
 	public class TutorialWizard extends WizardFragment {
 
@@ -136,6 +136,6 @@ The next step in creating your own custom wizard layout is to inherit from **Wiz
 	    }
 	}
 
-Each Wizard inherits from WizardFragment and then have access to *wizard* field, which is the engine driving the wizard. The most important methods are *wizard.goNext()* and *wizard.goBack()* which control the flow of the wizard. [Learn more](API-Documentation).
+Each Wizard inherits from [WizardFragment](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html) and then have access to *[wizard](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html)* field, which is the engine driving the wizard. The most important methods are *[goNext()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a5d822f5eb8a4e5df02c0336d7872d84a)* and *[goBack()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a1a1e45fed5cc547f1927db2b7401fe7b)* which control the flow of the wizard.
 
 To see how to create the wizard steps, refer to [Simple Wizard Scenario Tutorial](Simple-Wizard-Tutorial).
