@@ -4,9 +4,9 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 
     * The source code for this tutorial is available on GitHub under wizardroid-sample folder
 
-* Create a **Fragment** that inherits from **BasicWizardLayout** and override *onSetup()* to define the wizard's flow
+* Create a [Fragment](http://developer.android.com/reference/android/app/Fragment.html) that inherits from [BasicWizardLayout](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1layouts_1_1_basic_wizard_layout.html) and override *[onSetup()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html#a1cab74608d86fe37163d7465d2bda988)* to define the wizard's flow
 * Set up the layout for each step (or reuse the same layout and dynamically modify its content)
-* Create your Wizard's steps by inheriting from **WizardStep**
+* Create your Wizard's steps by inheriting from [WizardStep](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_step.html)
 
 
 ###1.	Inheriting from BasicWizardLayout
@@ -40,7 +40,7 @@ Since we are using the built-in wizard layout, there is no need to handle *onCli
 
 #####1.A.    Buttons Labels
 
-You can change the default buttons' labels by calling *setNextButtonLabel(string)*, *setBackButtonLabel(string)*, *setFinishButtonLabel(string)* in *onSetup()*.
+You can change the default buttons' labels by calling *[setNextButtonLabel(string)](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1layouts_1_1_basic_wizard_layout.html#a3acee3cbc34bfa47f10dd39dc13d04d0)*, *[setBackButtonLabel(string)](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1layouts_1_1_basic_wizard_layout.html#ab929c3ad3d788d6076f1665db8e89b70)*, *[setFinishButtonLabel(string)](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1layouts_1_1_basic_wizard_layout.html#ae5e3666addff2d24d7ac32267b68429d)* in *[onSetup()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html#a1cab74608d86fe37163d7465d2bda988)*.
 
 ###2.	Steps Layout
 

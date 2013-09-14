@@ -6,4 +6,4 @@
 * [[Creating Custom Wizard Layout|creating-Custom-Wizard-Layout]]
 * [[Advanced wizard tutorial|advanced-Wizard-Tutorial]]
 * [[WizarDroid Context|wizarDroid-Context]]
-* [[API Documentation|api-documentation]]
+* [[API Documentation|http://nimrodda.github.io/WizarDroid/javadoc/annotated.html]]
