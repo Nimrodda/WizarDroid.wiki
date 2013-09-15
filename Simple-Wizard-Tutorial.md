@@ -7,6 +7,7 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 * Create a [Fragment](http://developer.android.com/reference/android/app/Fragment.html) that inherits from [BasicWizardLayout](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1layouts_1_1_basic_wizard_layout.html) and override *[onSetup()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html#a1cab74608d86fe37163d7465d2bda988)* to define the wizard's flow
 * Set up the layout for each step (or reuse the same layout and dynamically modify its content)
 * Create your Wizard's steps by inheriting from [WizardStep](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_step.html)
+* Hook up the wizard to its host activity
 
 
 ###1.	Inheriting from BasicWizardLayout
@@ -103,6 +104,36 @@ For simplicity, we will re-use the same layout for all the steps and dynamically
 	        return v;
 	    }
 	}
+
+
+###4.	Hook up the wizard to its host activity
+	
+**IMPORTANT:** The activity MUST inherit from [FragmentActivity](http://developer.android.com/reference/android/support/v4/app/FragmentActivity.html) or its child classes! Otherwise, you will get the following exception when starting the activity: `android.view.InflateException: Binary XML file line #5: Error inflating class fragment`.
+
+	public class TutorialActivity extends FragmentActivity {
+	
+	    @Override
+	    public void onCreate(Bundle savedInstanceState) {
+	        super.onCreate(savedInstanceState);
+	        setContentView(R.layout.activity_tutorial);
+	    }
+	}
+
+And the activity's layout:
+
+	<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	    android:orientation="vertical"
+	    android:layout_width="fill_parent"
+	    android:layout_height="fill_parent">
+	
+	    <fragment
+	        android:id="@+id/tutorial_wizard_fragment"
+	        android:layout_width="match_parent"
+	        android:layout_height="wrap_content"
+	        android:name="org.codepond.wizardroid.sample.wizards.TutorialWizard" />
+	</FrameLayout>
+
+
 
 **That's it!** Run the application and see how it's working.
 
