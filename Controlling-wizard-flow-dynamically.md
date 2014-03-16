@@ -6,7 +6,7 @@ The example presented in this tutorial is included in `wizardroid-sample` projec
 
 The following diagram shows the lifecycle of a wizard in WizarDroid:
 
-<img src="img/WizarDroid-lifecycle.png" alt="WizarDroid Lifecycle" />
+<a href="img/WizarDroid-lifecycle.png"><img src="img/WizarDroid-lifecycle.png" alt="WizarDroid Lifecycle" /></a>
 
 WizarDroid handles dynamic wizard flow by defining each step as _required_ or _not required_. If a step is set _required_, by default it will be marked as _incomplete_.
 In this case, WizarDroid will ignore any call to `goNext()`. Therefore, in order to signal WizarDroid that it's ok to proceed to the next step, you must call `notifyCompleted(true)` from within the step itself.
