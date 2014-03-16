@@ -15,7 +15,7 @@ In this tutorial, I will guide you through the process by giving a simple exampl
 ###1.	Setting the step as Required
 
 When constructing the wizard flow, call `addStep(step class, true)`. This will tell WizarDroid that the step is required.
-WizarDroid will regard this step is "incomplete" until you explicitly define the step as completed.
+WizarDroid will regard this step as "incomplete" until you explicitly define the step as completed.
 
 	@Override
 	public WizardFlow onSetup() {
