@@ -55,7 +55,7 @@ and `notifyCompleted(false)` when it's not.
 	    }
 	});
 
-This in return, will enable/disable the 'Next' button when using the built in *BasicWizardLayout*. If you have your own [custom wizard layout](https://github.com/Nimrodda/WizarDroid/wiki/Creating-Custom-Wizard-Layout)),  `notifyCompleted(true)` will trigger the event `onStepChanged()`. In the built-in `BasicWizardLayout#onStepChanged()` will update the wizard controls accordingly.
+This in return, will enable/disable the 'Next' button when using the built in *BasicWizardLayout*. In case you are using your own [custom wizard layout](https://github.com/Nimrodda/WizarDroid/wiki/Creating-Custom-Wizard-Layout), `notifyCompleted(true)` will trigger the event `onStepChanged()`. In the built-in `BasicWizardLayout#onStepChanged()` will update the wizard controls accordingly.
 
 	/**
 	 * Event triggered after a step was changed, updating the button labels accordingly
