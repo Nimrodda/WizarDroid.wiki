@@ -4,5 +4,5 @@
 * [[Build and Usage|build-and-Usage]]
 * [[Simple wizard tutorial|simple-Wizard-Tutorial]]
 * [[Creating Custom Wizard Layout|creating-Custom-Wizard-Layout]]
-* [[Advanced wizard tutorial|Passing-data-among-steps-and-persisting-user-input]]
+* [[Passing data among steps and persisting user input|Passing-data-among-steps-and-persisting-user-input]]
 * [[WizarDroid Context|wizarDroid-Context]]
