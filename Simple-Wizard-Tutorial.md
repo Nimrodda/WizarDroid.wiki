@@ -139,4 +139,4 @@ And the activity's layout:
 
 
 This is just a very basic example of what you can do with WizarDroid.
-Carry on to the next tutorial to learn how you can create a form in multiple steps while WizarDroid handles persistence in the background. [Advanced Tutorial](Advanced-Wizard-Tutorial).
+Carry on to the [next tutorial](Passing-data-among-steps-and-persisting-user-input) to learn. how you can create a form in multiple steps while WizarDroid handles persistence in the background.
