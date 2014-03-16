@@ -9,7 +9,7 @@ This tutorial demonstrates a form implemented in a couple of steps and WizarDroi
 * Create your Wizard's steps by inheriting from **WizardStep** and override *onExit(int exitCode)* to do some work before proceeding to the next step
 * Annotate steps fields which you'd like WizarDroid to persist in its context with [@ContextVariable](WizarDroid-Context)
 
-###1.	Inherting from WizardFragment
+###1.	Inherting from BasicWizardLayout
 Same as in [Simple Wizard Tutorial](Simple-Wizard-Tutorial#2---Inheriting-from-WizardFragment).
 
 ###2.	Steps Layout
