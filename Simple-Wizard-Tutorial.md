@@ -37,7 +37,7 @@ This tutorial demonstrates a simple case scenario where the wizard is only provi
 	    }
 	}
 
-Since we are using the built-in wizard layout, there is no need to handle *onClick()* event for the wizard control buttons. In this scenario we just display text without any input given from the user. Make sure to check out the [Advanced wizard tutorial](Advanced-Wizard-Tutorial) to learn how to handle input.
+Since we are using the built-in wizard layout, there is no need to handle *onClick()* event for the wizard control buttons. In this scenario we just display text without any input given from the user. Learn how to handle user input and persist it among steps in [this tutorial](Passing-data-among-steps-and-persisting-user-input).
 
 #####1.A.    Buttons Labels
 
