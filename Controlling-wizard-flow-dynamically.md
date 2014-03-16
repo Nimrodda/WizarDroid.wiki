@@ -1,4 +1,4 @@
-_Since WizarDroid 1.1.0+_
+_Since WizarDroid 1.1+_
 
 It's possible to block users from proceeding to the next step until a certain rule is met. To do that, you need to configure the step as 'required' when constructing the wizard flow.
 For more info on how to construct the wizard flow, please refer to the [Simple Wizard Tutorial](https://github.com/Nimrodda/WizarDroid/wiki/Simple-Wizard-Tutorial).
