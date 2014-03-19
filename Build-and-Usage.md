@@ -1,6 +1,3 @@
-* [Include WizarDroid as a sub Gradle module](Build-and-Usage#including-wizardroid-as-a-sub-gradle-module)
-* [Configuring Proguard to work with WizarDroid](Build-and-Usage#configuring-proguard-to-work-with-wizardroid)
-
 WizarDroid is built using [Gradle](http://www.gradle.org/). Learn more about it here: [new build system](http://tools.android.com/tech-docs/new-build-system/user-guide).
 
 Include the following in your project's `build.gradle` and WizarDroid library will be downloaded automatically from Maven Central repository.
