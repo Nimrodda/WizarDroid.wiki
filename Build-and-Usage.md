@@ -21,10 +21,6 @@ If you are already using Gradle to build your project then this is going to be v
         compile 'org.codepond:wizardroid:1.2.0'
     }
 
-### Maven
-
-Unfortunately, there is no easy way to include WizarDroid dependency in `pom.xml` without some manual work beforehand. Since WizarDroid uses the latest _support-library-v4 r18_ which is not available in Maven Central Repository. (Tutorial coming soon...)
-
 ## Build from source with Gradle
 
 ###WARNING
@@ -105,13 +101,6 @@ First, make sure you fulfil the [prerequisites](Build-and-Usage#prerequisites). 
 	    compile 'com.android.support:support-v4:18.0.0'
 	    compile project(':wizardroid')
 	}
-
-
-## Download pre-compiled binary
-
-**Please read the [WARNING](build-and-usage#warning) before you continue.**
-
-Download the pre-compiled WizarDroid AAR from [SourceForge](https://sourceforge.net/projects/cpwizardroid/) and reference it from your project. [Check out](Build-and-Usage#Gradle-local-file-dependency) how reference it with Gradle.
 
 ## Configuring Proguard to work with WizarDroid
 
