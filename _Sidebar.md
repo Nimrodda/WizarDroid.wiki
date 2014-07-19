@@ -7,4 +7,4 @@
 * [[Passing data among steps and persisting user input|Passing-data-among-steps-and-persisting-user-input]]
 * [[WizarDroid Context|wizarDroid-Context]]
 * [[Controlling the wizard flow dynamically|Controlling-wizard-flow-dynamically]]
-* [[FAQ|faq]]
+* [[Frequently Asked Questions|faq]]
