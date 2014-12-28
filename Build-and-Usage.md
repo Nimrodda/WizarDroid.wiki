@@ -7,7 +7,7 @@ Include the following in your project's `build.gradle` and WizarDroid library wi
     }
 
     dependencies {
-        compile 'org.codepond:wizardroid:1.2.0'
+        compile 'org.codepond:wizardroid:1.3.0'
     }
 
 Alternatively you can Include WizarDroid as sub module. You can include `wizardroid` folder as a sub-module of your project. See [Google's tutorial](http://tools.android.com/tech-docs/new-build-system/user-guide#TOC-Dependencies-Android-Libraries-and-Multi-project-setup) if you are unfamiliar with how to set up a multi-module Gradle project. 
