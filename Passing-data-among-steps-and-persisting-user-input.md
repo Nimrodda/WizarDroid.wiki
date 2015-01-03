@@ -183,4 +183,3 @@ In this step we will show a summary of the input we received in the previous ste
 	}
 
 **That's it!** Run the application and see how it's working.
-

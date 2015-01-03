@@ -25,4 +25,4 @@ You can also define your own wizard's UI controls and call WizarDroid API direct
 
 # License
 
-You may use WizarDroid under the terms of [MIT License](https://github.com/Nimrodda/WizarDroid/blob/master/license).
+WizarDroid is available under the [MIT License](https://github.com/Nimrodda/WizarDroid/blob/master/license).

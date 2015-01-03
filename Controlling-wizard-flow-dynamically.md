@@ -1,4 +1,6 @@
-_Since WizarDroid 1.1+_
+_Since v1.1.0_
+_Modified v1.3.0_
+
 
 It's possible to block users from proceeding to the next step until a certain rule is met. To do that, you need to configure the step as 'required' when constructing the wizard flow.
 For more info on how to construct the wizard flow, please refer to the [Simple Wizard Tutorial](https://github.com/Nimrodda/WizarDroid/wiki/Simple-Wizard-Tutorial).
@@ -9,8 +11,11 @@ The following diagram shows the lifecycle of a wizard in WizarDroid:
 <a href="img/WizarDroid-lifecycle.png"><img src="img/WizarDroid-lifecycle.png" alt="WizarDroid Lifecycle" /></a>
 
 WizarDroid handles dynamic wizard flow by defining each step as _required_ or _not required_. If a step is set _required_, by default it will be marked as _incomplete_.
-In this case, WizarDroid will ignore any call to `goNext()`. Therefore, in order to signal WizarDroid that it's ok to proceed to the next step, you must call `notifyCompleted(true)` from within the step itself.
+In this case, WizarDroid will ignore any call to `goNext()`. Therefore, in order to signal WizarDroid that it's ok to proceed to the next step, you must call `notifyCompleted()` from within the step itself.
 In this tutorial, I will guide you through the process by giving a simple example.
+
+
+
 
 ###1.	Setting the step as Required
 
@@ -38,24 +43,24 @@ WizarDroid will regard this step as "incomplete" until you explicitly define the
 ###2.    Signaling WizarDroid that the step is completed
 
 Let's say we want to block the user from proceeding to the next step until a checkbox is ticked.
-We add a checkbox to the layout as normal and in its OnCheckedChangeListener implementation, we call `notifyCompleted(true)` when the checkbox is marked,
-and `notifyCompleted(false)` when it's not. 
+We add a checkbox to the layout as normal and in its OnCheckedChangeListener implementation, we call `notifyCompleted()` when the checkbox is marked,
+and `notifyIncomplete()` when it's not.
 
 	checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
 	    @Override
 	    public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
 	        if (isChecked) {
 	            //Notify that the step is completed
-	            notifyCompleted(true);
+	            notifyCompleted();
 	        }
 	        else {
 	            //Notify that the step is incomplete
-	            notifyCompleted(false);
+	            notifyIncomplete();
 	        }
 	    }
 	});
 
-This in return, will enable/disable the 'Next' button when using the built in *BasicWizardLayout*. In case you are using your own [custom wizard layout](https://github.com/Nimrodda/WizarDroid/wiki/Creating-Custom-Wizard-Layout), `notifyCompleted(true)` will trigger the event `onStepChanged()`. In the built-in `BasicWizardLayout#onStepChanged()` will update the wizard controls accordingly.
+This in return, will enable/disable the 'Next' button when using the built in *BasicWizardLayout*. In case you are using your own [custom wizard layout](https://github.com/Nimrodda/WizarDroid/wiki/Creating-Custom-Wizard-Layout), `notifyCompleted()` will trigger the event `onStepChanged()`. In the built-in `BasicWizardLayout#onStepChanged()` will update the wizard controls accordingly.
 
 	/**
 	 * Event triggered after a step was changed, updating the button labels accordingly
@@ -82,4 +87,4 @@ This in return, will enable/disable the 'Next' button when using the built in *B
 	            : getNextButtonLabel());
 	}
 
-You can easily build on top of this simple example if you have multiple form components you need to validate. For instance, you can have some logic which validates all form fields and if and only if validation for all fields is successful call `notifyCompleted(true)`.
+You can easily build on top of this simple example if you have multiple form components you need to validate. For instance, you can have some logic which validates all form fields and if and only if validation for all fields is successful call `notifyCompleted()`.
