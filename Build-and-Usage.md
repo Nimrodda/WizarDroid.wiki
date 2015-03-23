@@ -9,7 +9,7 @@ Include the following in your project's `build.gradle` and WizarDroid library wi
     }
 
     dependencies {
-        compile 'org.codepond:wizardroid:1.3.0'
+        compile 'org.codepond:wizardroid:1.3.1'
     }
 
 WizarDroid is depending on support library v4, which might not be in sync with the one you're using in your project. This issue is known as [transitive dependency issue](http://www.concretepage.com/build-tools/gradle/gradle-exclude-transitive-dependency-example). You can simply add the following to build.gradle to solve it:
