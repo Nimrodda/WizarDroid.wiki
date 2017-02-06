@@ -67,7 +67,7 @@ WizarDroid is built on top of Android's [ViewPager](http://developer.android.com
 
 The next step in creating your own custom wizard layout is to inherit from **[WizardFragment](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard_fragment.html)** and wire your controls events to make calls to WizarDroid API through the inherited *[wizard](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html)* field member. Call method *[goNext()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a5d822f5eb8a4e5df02c0336d7872d84a)* and *[goBack()](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html#a1a1e45fed5cc547f1927db2b7401fe7b)* accordingly. Refer to [Wizard](http://nimrodda.github.io/WizarDroid/javadoc/classorg_1_1codepond_1_1wizardroid_1_1_wizard.html) for more info about other useful methods.
 
-	public class TutorialWizard extends WizardFragment {
+	public class TutorialWizard extends WizardFragment implements View.OnClickListener {
 
 	    //You must have an empty constructor according to Fragment documentation
 	    public TutorialWizard() {
